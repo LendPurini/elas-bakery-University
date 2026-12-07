@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ela’s Bakery | Orders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Ela’s Bakery</a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="orders.html" aria-current="page">Orders</a></li>
+          <li><a href="login.html">Log In</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="orders-box">
+        <img class="orders-bg" src="images/premium_photo-1665669263531-cdcbe18e7fe4.avif" alt="">
+
+        <div class="content">
+          <section class="content-main">
+            <h1>Orders</h1>
+
+            <div class="slider">
+              <button class="slider-button" id="prev" aria-label="Previous category">&lt;</button>
+              <div class="slider-window">
+                <div class="slider-track">
+                  <article class="slide menu-category">
+                    <h2>Bread</h2>
+                    <ul>
+                      <li><span>Sourdough loaf</span><span>€3.00</span></li>
+                      <li><span>Whole wheat loaf</span><span>€2.50</span></li>
+                      <li><span>Milk rolls (6)</span><span>€2.00</span></li>
+                    </ul>
+                  </article>
+
+                  <article class="slide menu-category">
+                    <h2>Pastries</h2>
+                    <ul>
+                      <li><span>Walnut pastry</span><span>€1.80</span></li>
+                      <li><span>Butter croissant</span><span>€1.50</span></li>
+                      <li><span>Cinnamon roll</span><span>€2.00</span></li>
+                    </ul>
+                  </article>
+
+                  <article class="slide menu-category">
+                    <h2>Full-Sized Cakes</h2>
+                    <ul>
+                      <li><span>Strawberry cake</span><span>€18.00</span></li>
+                      <li><span>Chocolate cake</span><span>€16.00</span></li>
+                      <li><span>Cheesecake</span><span>€15.00</span></li>
+                    </ul>
+                  </article>
+                </div>
+              </div>
+              <button class="slider-button" id="next" aria-label="Next category">&gt;</button>
+            </div>
+          </section>
+
+          <aside class="sidebar">
+            <h2>How to order</h2>
+            <p>Call us or send an email with what you would like and when you will pick it up.</p>
+            <p>Cakes need to be ordered one day ahead.</p>
+            <ul>
+              <li>hello@elasbakery.example</li>
+              <li>+383 44 000 000</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ela’s Bakery. Fictional bakery made for a university project.</p>
+  </footer>
+  <script src="js/slider.js"></script>
+</body>
+</html>
