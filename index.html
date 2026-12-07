@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ela’s Bakery | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Ela’s Bakery</a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="orders.html">Orders</a></li>
+          <li><a href="login.html">Log In</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Sweet Moments,<br>Freshly Baked!</h1>
+        <p>
+          Ela’s Bakery is where delicious treats, fresh ingredients, and homemade 
+          love come together to make every moment sweeter!
+        </p>
+        <a class="btn" href="orders.html">I’d like to order!</a>
+      </div>
+      <div class="hero-image">
+        <img src="images/pexels-nataliaolivera-30632259.jpg" alt="Freshly baked walnut pastries and croissants">
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Fresh today</h2>
+      <div class="slider">
+        <button class="slider-button" id="prev" aria-label="Previous item">&lt;</button>
+        <div class="slider-window">
+          <div class="slider-track">
+            <article class="slide">
+              <img class="slide-bg" src="images/wallnut.jpg" alt="">
+              <h3>Walnut pastry</h3>
+              <p>Flaky layers filled with walnuts and honey, baked every morning.</p>
+            </article>
+            <article class="slide">
+              <img class="slide-bg" src="images/sourdough.jpg" alt="">
+              <h3>Sourdough loaf</h3>
+              <p>A slow-fermented loaf with a crisp crust and a soft, airy inside.</p>
+            </article>
+            <article class="slide">
+              <img class="slide-bg" src="images/Strawberry Cake.jpg" alt="">
+              <h3>Strawberry cake</h3>
+              <p>Light sponge, whipped cream and fresh strawberries. Order a day ahead.</p>
+            </article>
+          </div>
+        </div>
+        <button class="slider-button" id="next" aria-label="Next item">&gt;</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ela’s Bakery. Fictional bakery made for a university project.</p>
+  </footer>
+  <script src="js/slider.js"></script>
+</body>
+</html>
