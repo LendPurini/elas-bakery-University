@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ela’s Bakery | Log In</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Ela’s Bakery</a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="orders.html">Orders</a></li>
+          <li><a href="login.html" aria-current="page">Log In</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container form-page">
+      <section class="form-box">
+        <h1>Log In</h1>
+        <form action="index.html" method="get">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <div class="password-field">
+              <input type="password" id="password" name="password" required>
+              <button type="button" class="btn toggle-password" data-target="password">Show</button>
+            </div>
+          </div>
+
+          <div class="form-group option">
+            <input type="checkbox" id="remember" name="remember">
+            <label for="remember">Remember me</label>
+          </div>
+
+          <button type="submit" class="btn">Log in</button>
+        </form>
+        <p class="form-note">No account yet? <a href="register.html">Sign up</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ela’s Bakery. Fictional bakery made for a university project.</p>
+  </footer>
+  <script src="js/password.js"></script>
+</body>
+</html>
